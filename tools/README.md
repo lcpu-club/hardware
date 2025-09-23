@@ -8,4 +8,5 @@
 ### Design
 1. Kicad: PCB Electronic Design Automation
 2. Incisive: Cadence NC-Verilog Simulator
-3. Vivado: Xilinx FPGA DK
+3. Modelsim: Mentor Verilog Simulator
+4. Vivado: Xilinx FPGA DK

@@ -19,17 +19,17 @@
 - MIPI PHY TX/RX 4 lanes
 
 #### HAT
-##### 1. Top HAT
+##### 1. Bottom HAT (Replace Video Output HAT)
+- 双路千兆位以太网
+
+##### 2. Top HAT
 - USB HID to I2C HID Converter
 - 立体声音频输出
-- 音频高精度参考时钟芯片
+- 高精度参考时钟生成
 
-##### 2. Top-Top HAT
-- Option 1: 视频输入扩展板, 来自 HDMI、CSI-2、DVP、USB(Convert by MPU) 等
-- Option 2(*): eMMC 扩展板; 或 NAND Flash 板
-- Option 3(*): 蓝牙音频扩展板, 搭载蓝牙音频发射与接受功能
-- Option 4(*): ADC/DAC 扩展板
-
-##### 3. Bottom HAT (Replace Video Output HAT)
-- Option 1: 双路 RTL8211 千兆以太网, 26 pins
-- Option 2(*): FT245 USB2.0 FIFO, 用于和主机进行通讯; 或 USB2.0 UTMI PHY; 或 USB3.0
+#### Optional
+- Option 1: 视频输入, 来自 HDMI、CSI-2、DVP等
+- Option 2: USB 2.0 FIFO; USB 2.0 ULPI
+- Option 3(*): eMMC 扩展板; NAND Flash
+- Option 4(*): 蓝牙音频扩展板, 搭载蓝牙音频发射与接受功能
+- Option 5(*): ADC/DAC 扩展板
